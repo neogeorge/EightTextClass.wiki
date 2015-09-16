@@ -727,7 +727,7 @@ namespace FL.Class
         /// <summary>
         /// 直使
         /// </summary>
-        public string LabelZhiShih { get; set; }
+        public string LabelZhiShi { get; set; }
         /// <summary>
         /// 直符
         /// </summary>
@@ -933,6 +933,30 @@ namespace FL.Class
         /// 八神九離宮
         /// </summary>
         public string LabelEightGod9 { get; set; }
+
+        #endregion
+
+        #region 吉兇神
+
+        public string LabelGMDKGoodGod1 { get; set; }
+        public string LabelGMDKGoodGod2 { get; set; }
+        public string LabelGMDKGoodGod3 { get; set; }
+        public string LabelGMDKGoodGod4 { get; set; }
+        public string LabelGMDKGoodGod6 { get; set; }
+        public string LabelGMDKGoodGod7 { get; set; }
+        public string LabelGMDKGoodGod8 { get; set; }
+        public string LabelGMDKGoodGod9 { get; set; }
+        public string LabelGMDKGoodGodOther { get; set; }
+
+        public string LabelGMDKBadGod1 { get; set; }
+        public string LabelGMDKBadGod2 { get; set; }
+        public string LabelGMDKBadGod3 { get; set; }
+        public string LabelGMDKBadGod4 { get; set; }
+        public string LabelGMDKBadGod6 { get; set; }
+        public string LabelGMDKBadGod7 { get; set; }
+        public string LabelGMDKBadGod8 { get; set; }
+        public string LabelGMDKBadGod9 { get; set; }
+        public string LabelGMDKBadGodOther { get; set; }
 
         #endregion
     }
