@@ -45,7 +45,7 @@ namespace FL.Class
         /// </summary>
         public string ddlPlate { get; set; }
         /// <summary>
-        /// 是否為流年下拉選單連動
+        /// 是否為流年/所求下拉選單連動
         /// </summary>
         public string mode { get; set; }
         /// <summary>
@@ -709,6 +709,10 @@ namespace FL.Class
 
         #region 基本
         /// <summary>
+        /// 年月日時盤
+        /// </summary>
+        public string typeMode { get; set; }
+        /// <summary>
         /// 陰/陽遁
         /// </summary>
         public string ddlYinYang { get; set; }
@@ -716,6 +720,10 @@ namespace FL.Class
         /// 第幾局
         /// </summary>
         public string ddlBureauNumber { get; set; }
+        /// <summary>
+        /// 所求
+        /// </summary>
+        public string ddlAsk { get; set; }
         /// <summary>
         /// 旬
         /// </summary>
@@ -732,6 +740,20 @@ namespace FL.Class
         /// 直符
         /// </summary>
         public string LabelZhiFu { get; set; }
+
+        /// <summary>
+        /// 吉方
+        /// </summary>
+        public string LabelGoodPosition { get; set; }
+
+        /// <summary>
+        /// 吉方文字
+        /// </summary>
+        public string LabelGoodPositionText { get; set; }
+        /// <summary>
+        /// 所求備註
+        /// </summary>
+        public string LabelAskRemark { get; set; }
 
         #endregion
 
