@@ -981,5 +981,169 @@ namespace FL.Class
         public string LabelGMDKBadGodOther { get; set; }
 
         #endregion
+
+        //----------PG----------
+
+        #region 基本
+        /// <summary>
+        /// 本卦卦名
+        /// </summary>
+        public string LabelMainPG { get; set; }
+        /// <summary>
+        /// 本卦爻數
+        /// </summary>
+        public string LabelMainPGKey { get; set; }
+        /// <summary>
+        /// 化卦卦名
+        /// </summary>
+        public string LabelDetailPG { get; set; }
+        /// <summary>
+        /// 化卦爻數
+        /// </summary>
+        public string LabelDetailPGKey { get; set; }
+        /// <summary>
+        /// 是否有動爻
+        /// </summary>
+        public string IsAction { get; set; }
+        /// <summary>
+        /// 本卦宮位
+        /// </summary>
+        public string PGPlate { get; set; }
+        #endregion
+
+        #region 本卦爻數
+        /// <summary>
+        /// 初爻爻數
+        /// </summary>
+        public string hfYu1 { get; set; }
+        /// <summary>
+        /// 二爻爻數
+        /// </summary>
+        public string hfYu2 { get; set; }
+        /// <summary>
+        /// 三爻爻數
+        /// </summary>
+        public string hfYu3 { get; set; }
+        /// <summary>
+        /// 四爻爻數
+        /// </summary>
+        public string hfYu4 { get; set; }
+        /// <summary>
+        /// 五爻爻數
+        /// </summary>
+        public string hfYu5 { get; set; }
+        /// <summary>
+        /// 上爻爻數
+        /// </summary>
+        public string hfYu6 { get; set; }
+        /// <summary>
+        /// 是否為手機版
+        /// </summary>
+        public string hfIsMobile { get; set; }
+        #endregion
+
+        #region 爻圖片
+        /// <summary>
+        /// 本卦初爻圖
+        /// </summary>
+        public string hfdivImg1 { get; set; }
+        /// <summary>
+        /// 本卦二爻圖
+        /// </summary>
+        public string hfdivImg2 { get; set; }
+        /// <summary>
+        /// 本卦三爻圖
+        /// </summary>
+        public string hfdivImg3 { get; set; }
+        /// <summary>
+        /// 本卦四爻圖
+        /// </summary>
+        public string hfdivImg4 { get; set; }
+        /// <summary>
+        /// 本卦五爻圖
+        /// </summary>
+        public string hfdivImg5 { get; set; }
+        /// <summary>
+        /// 本卦上爻圖
+        /// </summary>
+        public string hfdivImg6 { get; set; }
+
+        /// <summary>
+        /// 化卦初爻圖
+        /// </summary>
+        public string hfdivImg1_2 { get; set; }
+        /// <summary>
+        /// 化卦二爻圖
+        /// </summary>
+        public string hfdivImg2_2 { get; set; }
+        /// <summary>
+        /// 化卦三爻圖
+        /// </summary>
+        public string hfdivImg3_2 { get; set; }
+        /// <summary>
+        /// 化卦四爻圖
+        /// </summary>
+        public string hfdivImg4_2 { get; set; }
+        /// <summary>
+        /// 化卦五爻圖
+        /// </summary>
+        public string hfdivImg5_2 { get; set; }
+        /// <summary>
+        /// 化卦上爻圖
+        /// </summary>
+        public string hfdivImg6_2 { get; set; }
+        #endregion
+
+        #region 卦的納甲
+        /// <summary>
+        /// 本卦初爻納甲
+        /// </summary>
+        public string LabelMainNG1 { get; set; }
+        /// <summary>
+        /// 本卦二爻納甲
+        /// </summary>
+        public string LabelMainNG2 { get; set; }
+        /// <summary>
+        /// 本卦三爻納甲
+        /// </summary>
+        public string LabelMainNG3 { get; set; }
+        /// <summary>
+        /// 本卦四爻納甲
+        /// </summary>
+        public string LabelMainNG4 { get; set; }
+        /// <summary>
+        /// 本卦五爻納甲
+        /// </summary>
+        public string LabelMainNG5 { get; set; }
+        /// <summary>
+        /// 本卦上爻納甲
+        /// </summary>
+        public string LabelMainNG6 { get; set; }
+
+        /// <summary>
+        /// 化卦初爻納甲
+        /// </summary>
+        public string LabelDetailNG1 { get; set; }
+        /// <summary>
+        /// 化卦二爻納甲
+        /// </summary>
+        public string LabelDetailNG2 { get; set; }
+        /// <summary>
+        /// 化卦三爻納甲
+        /// </summary>
+        public string LabelDetailNG3 { get; set; }
+        /// <summary>
+        /// 化卦四爻納甲
+        /// </summary>
+        public string LabelDetailNG4 { get; set; }
+        /// <summary>
+        /// 化卦五爻納甲
+        /// </summary>
+        public string LabelDetailNG5 { get; set; }
+        /// <summary>
+        /// 化卦上爻納甲
+        /// </summary>
+        public string LabelDetailNG6 { get; set; }
+        #endregion
     }
 }
