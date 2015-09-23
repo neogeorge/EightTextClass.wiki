@@ -1110,6 +1110,33 @@ namespace FL.Class
         public string hfdivImg6_2 { get; set; }
         #endregion
 
+        #region 世應爻
+        /// <summary>
+        /// 初爻世應爻
+        /// </summary>
+        public string LabelShiYing1 { get; set; }
+        /// <summary>
+        /// 二爻世應爻
+        /// </summary>
+        public string LabelShiYing2 { get; set; }
+        /// <summary>
+        /// 三爻世應爻
+        /// </summary>
+        public string LabelShiYing3 { get; set; }
+        /// <summary>
+        /// 四爻世應爻
+        /// </summary>
+        public string LabelShiYing4 { get; set; }
+        /// <summary>
+        /// 五爻世應爻
+        /// </summary>
+        public string LabelShiYing5 { get; set; }
+        /// <summary>
+        /// 上爻世應爻
+        /// </summary>
+        public string LabelShiYing6 { get; set; }
+        #endregion
+
         #region 卦的納甲
         /// <summary>
         /// 本卦初爻納甲
@@ -1212,6 +1239,33 @@ namespace FL.Class
         /// 化卦上爻六親
         /// </summary>
         public string LabelDetailLiuQin6 { get; set; }
+        #endregion
+
+        #region 卦的六獸
+        /// <summary>
+        /// 本卦初爻六獸
+        /// </summary>
+        public string LabelMainLiuShou1 { get; set; }
+        /// <summary>
+        /// 本卦二爻六獸
+        /// </summary>
+        public string LabelMainLiuShou2 { get; set; }
+        /// <summary>
+        /// 本卦三爻六獸
+        /// </summary>
+        public string LabelMainLiuShou3 { get; set; }
+        /// <summary>
+        /// 本卦四爻六獸
+        /// </summary>
+        public string LabelMainLiuShou4 { get; set; }
+        /// <summary>
+        /// 本卦五爻六獸
+        /// </summary>
+        public string LabelMainLiuShou5 { get; set; }
+        /// <summary>
+        /// 本卦上爻六獸
+        /// </summary>
+        public string LabelMainLiuShou6 { get; set; }
         #endregion
     }
 }
