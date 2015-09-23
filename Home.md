@@ -1009,6 +1009,22 @@ namespace FL.Class
         /// 本卦宮位
         /// </summary>
         public string PGPlate { get; set; }
+        /// <summary>
+        /// 旺相
+        /// </summary>
+        public string PGWangXiang { get; set; }
+        /// <summary>
+        /// 月破
+        /// </summary>
+        public string PGYuePo { get; set; }
+        /// <summary>
+        /// 日沖
+        /// </summary>
+        public string PGRiChong { get; set; }
+        /// <summary>
+        /// 空亡
+        /// </summary>
+        public string PGKongWang { get; set; }
         #endregion
 
         #region 本卦爻數
@@ -1144,6 +1160,58 @@ namespace FL.Class
         /// 化卦上爻納甲
         /// </summary>
         public string LabelDetailNG6 { get; set; }
+        #endregion
+
+        #region 卦的六親
+        /// <summary>
+        /// 本卦初爻六親
+        /// </summary>
+        public string LabelMainLiuQin1 { get; set; }
+        /// <summary>
+        /// 本卦二爻六親
+        /// </summary>
+        public string LabelMainLiuQin2 { get; set; }
+        /// <summary>
+        /// 本卦三爻六親
+        /// </summary>
+        public string LabelMainLiuQin3 { get; set; }
+        /// <summary>
+        /// 本卦四爻六親
+        /// </summary>
+        public string LabelMainLiuQin4 { get; set; }
+        /// <summary>
+        /// 本卦五爻六親
+        /// </summary>
+        public string LabelMainLiuQin5 { get; set; }
+        /// <summary>
+        /// 本卦上爻六親
+        /// </summary>
+        public string LabelMainLiuQin6 { get; set; }
+
+        /// <summary>
+        /// 化卦初爻六親
+        /// </summary>
+        public string LabelDetailLiuQin1 { get; set; }
+        /// <summary>
+        /// 化卦二爻六親
+        /// </summary>
+        public string LabelDetailLiuQin2 { get; set; }
+        /// <summary>
+        /// 化卦三爻六親
+        /// </summary>
+        public string LabelDetailLiuQin3 { get; set; }
+        /// <summary>
+        /// 化卦四爻六親
+        /// </summary>
+        public string LabelDetailLiuQin4 { get; set; }
+        /// <summary>
+        /// 化卦五爻六親
+        /// </summary>
+        public string LabelDetailLiuQin5 { get; set; }
+        /// <summary>
+        /// 化卦上爻六親
+        /// </summary>
+        public string LabelDetailLiuQin6 { get; set; }
         #endregion
     }
 }
