@@ -1025,6 +1025,10 @@ namespace FL.Class
         /// 空亡
         /// </summary>
         public string PGKongWang { get; set; }
+        /// <summary>
+        /// 手/自動占卦
+        /// </summary>
+        public string hfIsAuto { get; set; }
         #endregion
 
         #region 本卦爻數
